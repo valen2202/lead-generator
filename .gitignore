@@ -3,6 +3,9 @@
 credentials.json
 token.json
 
+# Claude Code internal instructions (not for public repo)
+CLAUDE.md
+
 # Temporary processing files
 .tmp/
 
